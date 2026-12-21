@@ -167,6 +167,7 @@ Standout community servers by traction and activity.
 
 ### Finance & Crypto
 
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) `remote` — Free, keyless remote MCP server (`https://mcp.aikstockdata.com/mcp`, 12 tools) for Korean listed equities (KOSPI/KOSDAQ/KONEX T+1 settled closes, DART filings with receipt minute, earnings, and post-filing market-adjusted statistics; non-commercial with attribution, no investment advice).
 | Server | Description | Lang | Activity | ⭐ |
 |---|---|---|:--:|--:|
 | [Equibles](https://github.com/daniel3303/Equibles) | Self-hosted financial data MCP server for US companies: SEC filings with full-text search, XBRL financial statements, 13F holdings, insider and congressional trades, short interest and FRED macro series. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" alt="C#" title="C#"> | 🟢 0d | 259 |
